@@ -1,22 +1,24 @@
 # What's up? 👋
-### Full Stack Developer | Lahore, Pakistan
+### Backend and Platform Engineer | Lahore, Pakistan
 
 - Contact: contact.maiznadeem@gmail.com
-- Portfolio: [portfolio.himaiz.com](https://portfolio.himaiz.com)
+- Portfolio: [himaiz.com](https://himaiz.com)
 
-I’m interested in cloud computing, machine learning, and building AI-driven applications at scale. I don't like coding 24/7 tho.
+I lead the backend at Qoria and build radio-engineering software at EZ-Spectrum. I’m interested in cloud computing, scaling, and building AI-driven applications. I don't like coding 24/7 tho.
 
 ## Skills
 
 I don’t rely on a specific technology; rather, I focus on the app architecture and what suits best.
 
-**Languages:** Javascript, Python, C/C++, C#, SQL (MySQL, MSSQL), HTML/CSS
+**Languages:** Python, TypeScript, JavaScript, C#, SQL
 <br/>
-**Frameworks:** React, Node.js (Express), React Native, Next.js, Windows Presentation Foundation (WPF), Material-UI, Tailwind CSS
+**Backend and data:** Django, .NET, Node.js, REST APIs, PostgreSQL, PostGIS, MySQL, MongoDB, Redis, Valkey
 <br/>
-**Developer Tools:** Git, Docker, Google Cloud Platform (GCP), Amazon Web Services (AWS), Firebase, Google Colab, Kaggle
+**Cloud and DevOps:** AWS (ECS, Aurora Serverless), Azure, Cloudflare Workers, Docker, GitHub Actions, CI/CD
 <br/>
-**Libraries & Packages:** Auth0, Clerk, Expo, Redux, React Query, TensorFlow, Pytorch
+**AI engineering:** LLM agents, tool calling, MCP servers, multi-agent orchestration (T3 Code, Claude Code), self-hosted Hermes Agent
+<br/>
+**Frontend and mobile:** React, React Native, Next.js
 <br/>
 
 ## Find Me Online
