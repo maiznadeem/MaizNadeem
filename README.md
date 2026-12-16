@@ -11,7 +11,7 @@ I run the backend at Qoria and work on radio engineering software at EZ-Spectrum
 ## Where I've worked
 
 <p>
-<a href="https://himaiz.com/work/qoria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/qoria-dark.jpg"><img src="assets/qoria-light.jpg" alt="Qoria, Backend Lead, Jul 2025 to now. The backend of a phone app, load-tested for about 100,000 daily users. ~100,000 daily users it was load-tested for." width="49%"></picture></a>
+<a href="https://himaiz.com/work/qoria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/qoria-dark.jpg"><img src="assets/qoria-light.jpg" alt="Qoria, Backend Lead, Jul 2025 to now. The backend of a phone app, load-tested for about 100,000 daily users." width="49%"></picture></a>
 <a href="https://himaiz.com/work/ez-spectrum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ez-spectrum-dark.jpg"><img src="assets/ez-spectrum-light.jpg" alt="EZ-Spectrum, Software Engineer, Jul 2025 to now. I rebuilt a radio engineering firm's software as one platform. 33× faster on the same 7,630 studies." width="49%"></picture></a>
 <a href="https://himaiz.com/work/prtl-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prtl-labs-dark.jpg"><img src="assets/prtl-labs-light.jpg" alt="PRTL Labs, Software Engineer, Oct 2024 to Jun 2025. A pipeline that orchestrates AI agents, from searching trends to posting. 10 durable steps from trend to post." width="49%"></picture></a>
 <a href="https://himaiz.com/work/helphive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/helphive-dark.jpg"><img src="assets/helphive-light.jpg" alt="HelpHive, Final year project. A marketplace where hotels book housekeeping staff by the hour. 25 km jobs nearby arrive as an alert." width="49%"></picture></a>
@@ -30,7 +30,7 @@ I run the backend at Qoria and work on radio engineering software at EZ-Spectrum
 
 ## What I use
 
-I care more about how an app is put together than about any one tool.
+I don’t rely on a specific technology; rather, I focus on the app architecture and what suits best.
 
 - **Languages:** Python, TypeScript, JavaScript, C#, SQL
 - **Backend and data:** Django, .NET, Node.js, REST APIs, PostgreSQL, PostGIS, MySQL, MongoDB, Redis, Valkey
